@@ -1,0 +1,24 @@
+{
+    "path": [
+        {
+            "title": "Home",
+            "path": "/"
+        },
+        {
+            "title": "Feature",
+            "path": "feature"
+        },
+        {
+            "title": "Results",
+            "path": "results"
+        },
+        {
+            "title": "Shop",
+            "path": "shop"
+        },
+        {
+            "title": "About",
+            "path": "about"
+        }
+    ]
+}
